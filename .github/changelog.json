@@ -1,6 +1,9 @@
 {
-  "commit": "a4d7b404bd2f3f3113b6b0a0a6631aaa6cee7191",
+  "commit": "b8b0cd2e8b314053df94ec4df9ed7e0a009f4b1f",
   "entries": [
+    {"date":"2026-12-14","commit":"b8b0cd2","pr":261,"type":"support","id":"xiaomi/cepheus","rom":"lineageos","kind":"updated","fields":["features.volte"]},
+    {"date":"2026-12-14","commit":"b8b0cd2","pr":261,"type":"support","id":"xiaomi/raphael","rom":"lineageos","kind":"updated","fields":["features.volte"]},
+    {"date":"2026-12-14","commit":"77bed49","pr":260,"type":"support","id":"google/sargo","rom":"lineageos","kind":"updated","fields":["features.vowifi"]},
     {"date":"2026-12-12","commit":"a4d7b40","pr":256,"type":"device","id":"fairphone/fp6","name":"Fairphone (Gen. 6)","kind":"updated","fields":["name","aliases","slug"]},
     {"date":"2026-12-12","commit":"a4d7b40","pr":256,"type":"device","id":"motorola/bronco","name":"ThinkPhone","kind":"updated","fields":["name","aliases","slug"]},
     {"date":"2026-12-12","commit":"fdf4b42","pr":254,"type":"device","id":"nothing/frogger","name":"Phone (4a)","kind":"updated","fields":["bootloader"]},
