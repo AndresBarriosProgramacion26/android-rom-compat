@@ -1,6 +1,7 @@
 {
-  "commit": "d614a9ca8ced9ddf7b62704ebe16f3f3816ffcb4",
+  "commit": "4b1c265ead512ea5975f3183a6f16d10b90f3ced",
   "entries": [
+    {"date":"2026-12-14","commit":"4b1c265","pr":267,"type":"device","id":"nubia/cerro","name":"Z60 Ultra","kind":"updated","fields":["bootloader"]},
     {"date":"2026-12-14","commit":"d614a9c","pr":266,"type":"support","id":"fairphone/fp3","rom":"stock","kind":"updated","fields":["security_until"]},
     {"date":"2026-12-14","commit":"d614a9c","pr":266,"type":"support","id":"google/dragon","rom":"lineageos","kind":"updated","fields":["status","android","install","maintainer"],"status":"active"},
     {"date":"2026-12-14","commit":"d614a9c","pr":266,"type":"support","id":"lenovo/malbec","rom":"crdroid","kind":"added"},
