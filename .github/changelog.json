@@ -1,6 +1,15 @@
 {
-  "commit": "9d9e79754c003fa780dbfcbd7d31dc35beb290ec",
+  "commit": "d614a9ca8ced9ddf7b62704ebe16f3f3816ffcb4",
   "entries": [
+    {"date":"2026-12-14","commit":"d614a9c","pr":266,"type":"support","id":"fairphone/fp3","rom":"stock","kind":"updated","fields":["security_until"]},
+    {"date":"2026-12-14","commit":"d614a9c","pr":266,"type":"support","id":"google/dragon","rom":"lineageos","kind":"updated","fields":["status","android","install","maintainer"],"status":"active"},
+    {"date":"2026-12-14","commit":"d614a9c","pr":266,"type":"support","id":"lenovo/malbec","rom":"crdroid","kind":"added"},
+    {"date":"2026-12-14","commit":"d614a9c","pr":266,"type":"support","id":"lenovo/malbecc","rom":"crdroid","kind":"added"},
+    {"date":"2026-12-14","commit":"d614a9c","pr":266,"type":"support","id":"xiaomi/haydn","rom":"lineageos","kind":"updated","fields":["android"]},
+    {"date":"2026-12-14","commit":"d614a9c","pr":266,"type":"support","id":"xiaomi/lisa","rom":"lineageos","kind":"updated","fields":["android"]},
+    {"date":"2026-12-14","commit":"d614a9c","pr":266,"type":"support","id":"xiaomi/mars","rom":"lineageos","kind":"updated","fields":["android"]},
+    {"date":"2026-12-14","commit":"d614a9c","pr":266,"type":"support","id":"xiaomi/renoir","rom":"lineageos","kind":"updated","fields":["android"]},
+    {"date":"2026-12-14","commit":"d614a9c","pr":266,"type":"support","id":"xiaomi/venus","rom":"lineageos","kind":"updated","fields":["android"]},
     {"date":"2026-12-14","commit":"9d9e797","pr":265,"type":"support","id":"xiaomi/haydn","rom":"lineageos","kind":"updated","fields":["features.volte"]},
     {"date":"2026-12-14","commit":"9d9e797","pr":265,"type":"support","id":"xiaomi/lisa","rom":"lineageos","kind":"updated","fields":["features.volte"]},
     {"date":"2026-12-14","commit":"9d9e797","pr":265,"type":"support","id":"xiaomi/mars","rom":"lineageos","kind":"updated","fields":["features.volte"]},
