@@ -1,6 +1,11 @@
 {
-  "commit": "ff556c36f75c87dcbc28776dd0a38598b18d867b",
+  "commit": "9d9e79754c003fa780dbfcbd7d31dc35beb290ec",
   "entries": [
+    {"date":"2026-12-14","commit":"9d9e797","pr":265,"type":"support","id":"xiaomi/haydn","rom":"lineageos","kind":"updated","fields":["features.volte"]},
+    {"date":"2026-12-14","commit":"9d9e797","pr":265,"type":"support","id":"xiaomi/lisa","rom":"lineageos","kind":"updated","fields":["features.volte"]},
+    {"date":"2026-12-14","commit":"9d9e797","pr":265,"type":"support","id":"xiaomi/mars","rom":"lineageos","kind":"updated","fields":["features.volte"]},
+    {"date":"2026-12-14","commit":"9d9e797","pr":265,"type":"support","id":"xiaomi/renoir","rom":"lineageos","kind":"updated","fields":["features.volte"]},
+    {"date":"2026-12-14","commit":"9d9e797","pr":265,"type":"support","id":"xiaomi/venus","rom":"lineageos","kind":"updated","fields":["features.volte"]},
     {"date":"2026-12-14","commit":"ff556c3","pr":264,"type":"device","id":"google/dragon","name":"Pixel C","kind":"updated","fields":["codenames"]},
     {"date":"2026-12-14","commit":"507fa44","pr":263,"type":"device","id":"lenovo/malbec","name":"Idea Tab Pro Gen 2","kind":"added"},
     {"date":"2026-12-14","commit":"507fa44","pr":263,"type":"device","id":"lenovo/malbecc","name":"Xiaoxin Pad Pro 13","kind":"added"},
