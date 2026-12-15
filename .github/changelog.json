@@ -1,6 +1,9 @@
 {
-  "commit": "7a68f39965d5dfd7e8aedd83418ff127bd7b6e1f",
+  "commit": "d4aa65c26c3159a735bb7174396fd8dce816013e",
   "entries": [
+    {"date":"2026-12-15","commit":"d4aa65c","pr":269,"type":"support","id":"motorola/devonf","rom":"stock","kind":"added"},
+    {"date":"2026-12-15","commit":"d4aa65c","pr":269,"type":"support","id":"xiaomi/renoir","rom":"derpfest","kind":"updated","fields":["status","android"],"status":"active"},
+    {"date":"2026-12-15","commit":"d4aa65c","pr":269,"type":"support","id":"xiaomi/vayu","rom":"lineageos","kind":"updated","fields":["android"]},
     {"date":"2026-12-14","commit":"7a68f39","pr":268,"type":"device","id":"motorola/devonf","name":"moto g73 5G","kind":"added"},
     {"date":"2026-12-14","commit":"7a68f39","pr":268,"type":"rom","id":"mistos","name":"Mist OS","kind":"added"},
     {"date":"2026-12-14","commit":"7a68f39","pr":268,"type":"support","id":"google/bluejay","rom":"mistos","kind":"added"},
