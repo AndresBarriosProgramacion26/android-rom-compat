@@ -1,6 +1,7 @@
 {
-  "commit": "d4aa65c26c3159a735bb7174396fd8dce816013e",
+  "commit": "68508106903173e803f18ec6a64ca156a6295969",
   "entries": [
+    {"date":"2026-12-16","commit":"6850810","pr":272,"type":"support","id":"xiaomi/vayu","rom":"lineageos","kind":"updated","fields":["features.volte"]},
     {"date":"2026-12-15","commit":"d4aa65c","pr":269,"type":"support","id":"motorola/devonf","rom":"stock","kind":"added"},
     {"date":"2026-12-15","commit":"d4aa65c","pr":269,"type":"support","id":"xiaomi/renoir","rom":"derpfest","kind":"updated","fields":["status","android"],"status":"active"},
     {"date":"2026-12-15","commit":"d4aa65c","pr":269,"type":"support","id":"xiaomi/vayu","rom":"lineageos","kind":"updated","fields":["android"]},
