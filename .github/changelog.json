@@ -1,6 +1,8 @@
 {
-  "commit": "0681d5c354e9c7ec3dbfd4fe61b17b85522440f0",
+  "commit": "ce26822e9162b0cd4c7b6f1ad91c031ca10c5c85",
   "entries": [
+    {"date":"2026-12-16","commit":"ce26822","pr":274,"type":"device","id":"amazon/onix","name":"Fire HD 8 (2020)","kind":"added"},
+    {"date":"2026-12-16","commit":"ce26822","pr":274,"type":"device","id":"amazon/quartz","name":"Fire 7 (2022)","kind":"added"},
     {"date":"2026-12-16","commit":"0681d5c","pr":273,"type":"support","id":"sony/pdx223","rom":"lineageos","kind":"updated","fields":["features.volte"]},
     {"date":"2026-12-16","commit":"6850810","pr":272,"type":"support","id":"xiaomi/vayu","rom":"lineageos","kind":"updated","fields":["features.volte"]},
     {"date":"2026-12-15","commit":"d4aa65c","pr":269,"type":"support","id":"motorola/devonf","rom":"stock","kind":"added"},
