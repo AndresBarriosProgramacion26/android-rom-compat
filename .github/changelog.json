@@ -1,6 +1,7 @@
 {
-  "commit": "ce26822e9162b0cd4c7b6f1ad91c031ca10c5c85",
+  "commit": "059693efad5eff73685f8986e93515724cfa7758",
   "entries": [
+    {"date":"2026-12-16","commit":"059693e","pr":275,"type":"device","id":"motorola/devonf","name":"moto g73 5G","kind":"updated","fields":["aliases"]},
     {"date":"2026-12-16","commit":"ce26822","pr":274,"type":"device","id":"amazon/onix","name":"Fire HD 8 (2020)","kind":"added"},
     {"date":"2026-12-16","commit":"ce26822","pr":274,"type":"device","id":"amazon/quartz","name":"Fire 7 (2022)","kind":"added"},
     {"date":"2026-12-16","commit":"0681d5c","pr":273,"type":"support","id":"sony/pdx223","rom":"lineageos","kind":"updated","fields":["features.volte"]},
